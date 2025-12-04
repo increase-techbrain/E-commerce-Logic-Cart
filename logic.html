@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHART LOGIC</title>
+</head>
+
+<body>
+
+    <button onclick="
+        console.log(`chart Quantity:${chartQuantity}`)">
+        show chart
+    </button>
+
+    <button onclick="
+    if(chartQuantity +1 > 10)
+    alert ('chart is full')
+    else{
+        chartQuantity ++
+        console.log(`chart Quantity:${chartQuantity}`)}
+        ">
+        Add chart
+    </button>
+
+    <button onclick="
+    if(chartQuantity+2 >10)
+    alert('chart is full')
+    else{
+    chartQuantity +=2
+    console.log(`chart Quantity:${chartQuantity}`)}">
+        Add 2
+    </button>
+
+    <button onclick="
+    if(chartQuantity +3 >10)
+    alert('chart is full')
+    else{
+        chartQuantity +=3
+        console.log(`chartQuantity: ${chartQuantity}`)}">
+        Add 3
+    </button>
+
+    <button onclick="
+    if(chartQuantity +4 >10)
+    alert('chart is full')
+    else{
+        chartQuantity +=4
+        console.log (`chartQuantity:${chartQuantity}`) }">
+        Add 4</button>
+
+    <button onclick="
+        if(chartQuantity +5 >10)
+        alert('cart is full')
+    else{
+         chartQuantity +=5
+    }
+    console.log(`chart Quantity:${chartQuantity}`)">
+        Add 5
+    </button>
+
+    <button onclick="
+    chartQuantity --
+    console.log(`chartQuantity:${chartQuantity}`);
+    ">
+        Reduce
+    </button>
+
+    <button onclick="
+        if(chartQuantity -1 <5)
+        alert('not  enough  items in chart');
+    else{
+        chartQuantity --
+    }
+        console.log(`chart Quantity:${chartQuantity}`) ;">
+        Remove from chart
+    </button>
+
+    <button onclick="
+    if(chartQuantity -2 <0)
+    alert(`not enough items in chart`);
+    else{
+    chartQuantity -=2
+    }
+    console.log(`chartQuantity:${chartQuantity}`);
+    ">Reduce 2 
+    </button>
+
+    <button onclick="
+    if(chartQuantity -3 <0)
+    alert('not enough items in chart')
+    else{
+        chartQuantity -=3 
+        
+    }console.log(`chartQuantity:${chartQuantity}`)
+     ">
+        Reduce 3
+
+    </button>
+
+    <button onclick="
+    chartQuantity = 0
+    alert('cart was reset')
+    console.log(`chart Quantity:${chartQuantity}`)
+
+    ">
+    Reset Chart
+
+    </button>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        chartQuantity = 0
+    </script>
+
+</body>
+
+</html>
